@@ -87,3 +87,4 @@ Community forum: https://ero-games.forumotion.com/f32-tales-of-angels-hack
 ## Keywords
 
 *tales of angels mod, tales of angels mod download, tales of angels unlocked, tales of angels full version, tales of angels mod menu, tales of angels mod pc, tales of angels mod steam, tales of angels hack, tales of angels unlimited gems, tales of angels all scene, tales of angels*
+ 
